@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1095933638064",
+    "project_id": "parkeasy-dd05f",
+    "storage_bucket": "parkeasy-dd05f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095933638064:android:303c5563a722887742d275",
+        "android_client_info": {
+          "package_name": "com.example.parking_mvp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1095933638064-1viphnlna0qcql86gukubo86i31ljc8m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAG1igImKzgl6q-02Un1bd_lEMuKWX1q5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1095933638064-1viphnlna0qcql86gukubo86i31ljc8m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
